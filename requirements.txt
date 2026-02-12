@@ -1,0 +1,13 @@
+# Weather Assistant - Dependencies
+# ================================
+# openai: We use the OpenAI Python SDK because OpenRouter's API is fully
+#          OpenAI-compatible. This means you can use the familiar OpenAI client
+#          but point it at OpenRouter's endpoint to access hundreds of models.
+openai>=1.30.0
+
+# requests: Simple HTTP library for calling the WeatherAPI.com REST endpoint.
+requests>=2.31.0
+
+# python-dotenv: Loads environment variables from a .env file so we never
+#                hardcode secrets (API keys) in source code.
+python-dotenv>=1.0.0
